@@ -2,7 +2,7 @@ The goal of this project is to _determine the meaning of a sentences_.
 This is an experimental AI project with reduct data sets.
 To carry out the project, we used the following libraries:
 1.  **Beautiful soup:** to facilitate dataset retrieval
-2. **Sckit-learn:** to create the algorithms
+2. **Scikit-learn:** to create the algorithms
 3. **Tkinter:** to create the GUI interface
 
 The different label of this project is:
